@@ -1,15 +1,15 @@
 {
   "name": "nodejs-ecommerce",
   "version": "1.0.0",
-  "description": "",
+  "description": "Simple dynamic ecommerce app",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
+  "author": "Prince",
   "license": "ISC",
   "dependencies": {
     "express": "^5.2.1"
   }
 }
+

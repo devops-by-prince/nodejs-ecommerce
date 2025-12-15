@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prince Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>⚡ Prince Futuristic Store</header>
+  <div class="container" id="products"></div>
+
+  <script>
+    fetch("/api/products")
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("products").innerHTML = data.map(p => `
+          <div class="card">
+            <h3>${p.name}</h3>
+            <p class="price">₹${p.price}</p>
+            <p class="desc">${p.description}</p>
+            <a class="btn" href="/product/${p.id}">View</a>
+          </div>
+        `).join("");
+      });
+  </script>
+</body>
+</html>
+
